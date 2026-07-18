@@ -1,0 +1,90 @@
+{
+    "_version": "1.12.0",
+    "sap.app": {
+        "id": "b70project.project2",
+        "type": "application",
+        "i18n": "i18n/i18n.properties",
+        "applicationVersion": {
+            "version": "0.0.1"
+        },
+        "title": "{{appTitle}}",
+        "description": "{{appDescription}}",
+        "resources": "resources.json"
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "icons": {
+            "icon": "",
+            "favIcon": "",
+            "phone": "",
+            "phone@2": "",
+            "tablet": "",
+            "tablet@2": ""
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+    "sap.ui5": {
+        "rootView": {
+            "viewName": "b70project.project2.view.App",
+            "type": "XML",
+            "id": "app"
+        },
+        "flexEnabled": true,
+        "dependencies": {
+            "minUI5Version": "1.150.0",
+            "libs": {
+                "sap.m": {},
+                "sap.ui.core": {}
+            }
+        },
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        },
+        "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings": {
+                    "bundleName": "b70project.project2.i18n.i18n"
+                }
+            }
+        },
+        "routing": {
+            "config": {
+                "routerClass": "sap.m.routing.Router",
+                "viewType": "XML",
+                "viewPath": "b70project.project2.view",
+                "controlId": "app",
+                "controlAggregation": "pages",
+                "clearControlAggregation": false
+            },
+            "routes": [
+                {
+                    "name": "RouteView1",
+                    "pattern": "",
+                    "target": "TargetView1"
+                },
+                {
+                    "name": "RouteView2",
+                    "pattern": "SecondView",
+                    "target": "TargetView2"
+                }
+            ],
+            "targets": {
+                "TargetView1": {
+                    "viewName": "View1",
+                    "viewLevel": 1
+                },
+                "TargetView2": {
+                    "viewName": "View2",
+                    "viewLevel": 2
+                }
+            }
+        }
+    }
+}
+ 

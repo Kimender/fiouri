@@ -1,0 +1,7 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    controllerName="b70project.project2.controller.View1">
+    <Page id="page" title="I am view 1">
+    </Page>
+</mvc:View>
